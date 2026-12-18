@@ -1,0 +1,16 @@
+# Exact versions the model was trained with on Kaggle (do not change these two)
+scikit-learn==1.6.1
+librosa==0.11.0
+# Everything else
+soundfile
+numpy
+scipy
+joblib
+pandas
+matplotlib
+reportlab
+fastapi
+uvicorn
+python-multipart
+# Only needed for the backup Streamlit app (app.py)
+streamlit>=1.35

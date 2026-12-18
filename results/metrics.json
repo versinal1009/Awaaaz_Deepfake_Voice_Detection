@@ -1,0 +1,55 @@
+{
+  "dataset": "ASVspoof 2019 LA (open dataset), 1 s chunks",
+  "model": "StandardScaler + SVM (RBF, C=10) on 140 acoustic features",
+  "sklearn_version": "1.6.1",
+  "librosa_version": "0.11.0",
+  "n_train_chunks": 7728,
+  "thresholds": {
+    "flag": 0.5602267165777186,
+    "review": 0.4102267165777186,
+    "full_fraction": 0.7
+  },
+  "level1": {
+    "accuracy": 0.995,
+    "precision": 0.9922279792746114,
+    "recall": 0.9973958333333334,
+    "f1": 0.9948051948051948,
+    "auc": 0.9993489583333334,
+    "eer": 0.004907852564102546,
+    "n": 800
+  },
+  "level1_chunk": {
+    "accuracy": 0.9779989523310634,
+    "precision": 0.9707724425887265,
+    "recall": 0.9851694915254238,
+    "f1": 0.9779179810725552,
+    "auc": 0.9976519276367788,
+    "eer": 0.02200371037147624,
+    "n": 1909
+  },
+  "level2": {
+    "accuracy": 0.983,
+    "precision": 0.9763313609467456,
+    "recall": 0.99,
+    "f1": 0.9831181727904668,
+    "auc": 0.9974240000000001,
+    "eer": 0.02000000000000001,
+    "n": 1000
+  },
+  "level2_chunk": {
+    "accuracy": 0.9464508094645081,
+    "precision": 0.9282477341389728,
+    "recall": 0.9730799683293745,
+    "f1": 0.9501352918438346,
+    "auc": 0.9911095635063749,
+    "eer": 0.04560839520297803,
+    "n": 2409
+  },
+  "level3": {
+    "n_spliced": 10,
+    "detected": 9,
+    "avg_error_s": 0.3333333333333333,
+    "n_genuine": 10,
+    "false_alarms": 2
+  }
+}
