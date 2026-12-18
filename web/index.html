@@ -156,6 +156,9 @@ body.scrolled .hud-bottom *{pointer-events:none}
 .drop span{color:var(--bone-2);font-size:var(--t-s)}
 .drop u{text-underline-offset:3px;text-decoration-color:var(--peach)}
 .hint{margin:18px 0 0;font-size:var(--t-xs);color:var(--bone-3)}
+/* prototype notice: model is still being trained, open data only */
+.proto-note{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px;width:fit-content;max-width:min(640px,100%);margin:18px auto 0;padding:8px 14px;border-radius:14px;border:1px solid rgba(242,193,78,.35);background:rgba(242,193,78,.08);font-size:var(--t-xs);line-height:1.45;color:var(--bone-2);text-align:center}
+.proto-note b{font-family:var(--mono);font-weight:500;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:#F2C14E;padding:2px 8px;border-radius:999px;border:1px solid rgba(242,193,78,.45)}
 .error{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:rgba(255,107,74,.12);border:1px solid rgba(255,107,74,.4);color:#FFD9CF;font-size:var(--t-s)}
 .error[hidden]{display:none}
 
@@ -392,6 +395,7 @@ ul.plain li{padding:3px 0}
           </label>
           <input type="file" id="file" class="sr-only" accept=".wav,.mp3,.flac,.ogg,.m4a,.mp4,.mov,audio/*,video/mp4,video/quicktime">
                     <p class="hint">Audio (WAV, MP3, FLAC, OGG, M4A) or video (MP4, MOV). Between 2 and 30 seconds, up to 100 MB. For videos, only the sound is checked. Your file is deleted after it's checked.</p>
+          <p class="proto-note"><b>Prototype</b><span>Still being trained. So far it has learned only from an open dataset (ASVspoof 2019), so treat every result as an estimate.</span></p>
         </div>
 
         
@@ -469,6 +473,7 @@ ul.plain li{padding:3px 0}
           <p class="cause-note">Most likely cause, based on the pattern of flagged seconds and test results.</p>
         </div>
         <div class="legend reveal" style="--i:2" id="legend"></div>
+        <div class="reveal" style="--i:2"><p class="proto-note"><b>Prototype</b><span>Still being trained. So far it has learned only from an open dataset (ASVspoof 2019), so treat every result as an estimate.</span></p></div>
       </div>
 
       <section class="block reveal" style="--i:3" aria-labelledby="h-tl">
@@ -503,7 +508,7 @@ ul.plain li{padding:3px 0}
       <section class="block reveal" style="--i:5">
         <p class="eyebrow">04 · Limits</p>
         <h2>What this result can't tell you</h2>
-        <p class="limits">This is an estimate, not proof. Timestamps are accurate to about half a second. Edits shorter than half a second, heavy background music or noise, and voices from AI generators the model hasn't seen can all lead to wrong results. For anything important, like a payment request, call the person back on a number you trust.</p>
+        <p class="limits">AWAAZ is an early prototype that is still being trained, and so far it has learned only from an open dataset (ASVspoof 2019 LA). This is an estimate, not proof. Timestamps are accurate to about half a second. Edits shorter than half a second, heavy background music or noise, and voices from AI generators the model hasn't seen can all lead to wrong results. For anything important, like a payment request, call the person back on a number you trust.</p>
         <div class="row actions">
           <button class="btn btn-primary" id="reportBtn">Download report</button>
           <button class="btn btn-quiet" id="againBtn">Check another recording</button>
@@ -516,6 +521,7 @@ ul.plain li{padding:3px 0}
   <div class="view about" id="view-about" hidden>
     <h1>How reliable is it?</h1>
     <p class="lede">The detector was trained on open, consented data and tested three ways: on held-back clips, on voices it never heard, and on clips with a fake part hidden at a known time.</p>
+    <p class="proto-note"><b>Prototype</b><span>The model is still being trained. So far it has learned only from an open dataset (ASVspoof 2019), so treat every result as an estimate.</span></p>
 
     <div class="sheet">
       <h2>Results by test level</h2>
